@@ -1,1 +1,4 @@
-Nicole Pingul
+Nicole Pingul
+pinguln@oregonstate.edu
+green
+One Direction
